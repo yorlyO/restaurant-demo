@@ -8,7 +8,6 @@ import "./App.css";
 
 export default function App() {
   const [cart, setCart] = useState([]);
-  const [selectedCategory, setSelectedCategory] = useState("All");
   const [showPayment, setShowPayment] = useState(false);
   const [cartOpen, setCartOpen] = useState(false);
 
@@ -57,8 +56,6 @@ export default function App() {
       <main className="app-main">
         <Menu
           dishes={dishes}
-          selectedCategory={selectedCategory}
-          onCategoryChange={setSelectedCategory}
           onAddToCart={addToCart}
         />
       </main>
